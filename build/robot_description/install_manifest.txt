@@ -19,6 +19,7 @@
 /home/malith/robot_arm/install/robot_description/share/robot_description/urdf/GP7.gazebo.urdf.xacro
 /home/malith/robot_arm/install/robot_description/share/robot_description/urdf/GP7_Robot_A1_ZAxis_A2.urdf
 /home/malith/robot_arm/install/robot_description/share/robot_description/urdf/GP7_Robot_A1_ZAxis_A2.csv:Zone.Identifier
+/home/malith/robot_arm/install/robot_description/share/robot_description/urdf/GP7.ros2_control.xacro
 /home/malith/robot_arm/install/robot_description/share/robot_description/urdf/robot.sdf
 /home/malith/robot_arm/install/robot_description/share/robot_description/urdf/GP7_Robot_A1_ZAxis_A2.urdf:Zone.Identifier
 /home/malith/robot_arm/install/robot_description/share/robot_description/urdf/GP7_Robot_A1_ZAxis_A2.csv
@@ -29,6 +30,7 @@
 /home/malith/robot_arm/install/robot_description/share/robot_description/launch/display.launch.py
 /home/malith/robot_arm/install/robot_description/share/robot_description/rviz/robot_config.rviz
 /home/malith/robot_arm/install/robot_description/share/robot_description/worlds/empty.world
+/home/malith/robot_arm/install/robot_description/share/robot_description/config/controllers.yaml
 /home/malith/robot_arm/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
 /home/malith/robot_arm/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
 /home/malith/robot_arm/install/robot_description/share/robot_description/environment/ament_prefix_path.sh

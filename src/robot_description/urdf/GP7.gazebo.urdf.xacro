@@ -4,6 +4,11 @@
   <!-- Gazebo plugins -->
   <gazebo>
     <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics">
+      <max_contacts>20</max_contacts>
+      <max_contacts_per_body>20</max_contacts_per_body>
+      <contact_surface>
+        <collide_bitmask>0xFFFFFFFF</collide_bitmask>
+      </contact_surface>
     </plugin>
     
     <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands">
@@ -22,19 +27,13 @@
     </plugin>
   </gazebo>
 
-  <!-- ROS2 Control Plugin -->
-  <gazebo>
-    <plugin filename="gz-sim-joint-controller-system" name="gz::sim::systems::JointController">
-    </plugin>
-  </gazebo>
-
   <!-- Set link properties for physics -->
   <gazebo reference="base_link">
     <gravity>true</gravity>
     <self_collide>false</self_collide>
   </gazebo>
 
-  <!-- Set friction and collision for all links (example for L1) -->
+  <!-- Set friction and collision for all links -->
   <gazebo reference="L1">
     <gravity>true</gravity>
     <self_collide>false</self_collide>
@@ -49,7 +48,6 @@
     </surface>
   </gazebo>
 
-  <!-- Repeat for other links: L2, L3, L4, L5, L6, L7, L8 -->
   <gazebo reference="L2">
     <gravity>true</gravity>
     <self_collide>false</self_collide>

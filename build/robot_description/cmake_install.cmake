@@ -49,6 +49,7 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
     "/home/malith/robot_arm/src/robot_description/launch"
     "/home/malith/robot_arm/src/robot_description/rviz"
     "/home/malith/robot_arm/src/robot_description/worlds"
+    "/home/malith/robot_arm/src/robot_description/config"
     )
 endif()
 

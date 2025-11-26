@@ -1,0 +1,50 @@
+# Controller Manager Configuration
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+
+    joint_trajectory_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+# Joint Trajectory Controller Configuration
+joint_trajectory_controller:
+  ros__parameters:
+    joints:
+      - J1
+      - J2
+      - J3
+      - J4
+      - J5
+      - J6
+      - J7
+      - J8
+
+    interface_name: effort
+    goal_time: 0.0
+    stopped_velocity_tolerance: 0.01
+    state_publish_rate: 50.0
+    state_publish_period: 0.01
+
+    action_monitor_rate: 20.0
+    allow_partial_joints_goal: true
+
+    constraints:
+      stopped_velocity_tolerance: 0. 01
+      goal_time: 0.0
+
+    gains:
+      J1: { p: 100. 0, d: 10.0, i: 0.0, i_clamp: 0.0, ff_velocity_weight: 0.0, antiwindup: true }
+      J2: { p: 100.0, d: 10.0, i: 0.0, i_clamp: 0.0, ff_velocity_weight: 0.0, antiwindup: true }
+      J3: { p: 100.0, d: 10.0, i: 0. 0, i_clamp: 0.0, ff_velocity_weight: 0.0, antiwindup: true }
+      J4: { p: 100. 0, d: 10.0, i: 0.0, i_clamp: 0. 0, ff_velocity_weight: 0.0, antiwindup: true }
+      J5: { p: 100.0, d: 10.0, i: 0.0, i_clamp: 0.0, ff_velocity_weight: 0.0, antiwindup: true }
+      J6: { p: 100.0, d: 10.0, i: 0.0, i_clamp: 0.0, ff_velocity_weight: 0.0, antiwindup: true }
+      J7: { p: 100.0, d: 10.0, i: 0. 0, i_clamp: 0.0, ff_velocity_weight: 0.0, antiwindup: true }
+      J8: { p: 100. 0, d: 10.0, i: 0.0, i_clamp: 0. 0, ff_velocity_weight: 0.0, antiwindup: true }
+
+# Joint State Broadcaster Configuration
+joint_state_broadcaster:
+  ros__parameters: {}

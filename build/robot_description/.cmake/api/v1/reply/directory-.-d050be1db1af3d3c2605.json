@@ -233,7 +233,8 @@
 				"urdf",
 				"launch",
 				"rviz",
-				"worlds"
+				"worlds",
+				"config"
 			],
 			"type" : "directory"
 		},
