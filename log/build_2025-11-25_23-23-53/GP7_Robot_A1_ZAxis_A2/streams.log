@@ -1,0 +1,23 @@
+[0.010s] Invoking command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2': /usr/bin/cmake --build /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2 -- -j8 -l8
+[0.036s] Invoked command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2' returned '0': /usr/bin/cmake --build /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2 -- -j8 -l8
+[0.045s] Invoking command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2': /usr/bin/cmake --install /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2
+[0.050s] -- Install configuration: ""
+[0.050s] -- Up-to-date: /config
+[0.050s] -- Up-to-date: /config/joint_names_GP7_Robot_A1_ZAxis_A2.yaml
+[0.051s] -- Up-to-date: /launch
+[0.051s] -- Up-to-date: /launch/display.launch
+[0.051s] -- Up-to-date: /launch/gazebo.launch
+[0.051s] -- Up-to-date: /meshes
+[0.051s] -- Up-to-date: /meshes/L2.STL
+[0.051s] -- Up-to-date: /meshes/L6.STL
+[0.052s] -- Up-to-date: /meshes/L7.STL
+[0.052s] -- Up-to-date: /meshes/base_link.STL
+[0.052s] -- Up-to-date: /meshes/L3.STL
+[0.052s] -- Up-to-date: /meshes/L4.STL
+[0.052s] -- Up-to-date: /meshes/L1.STL
+[0.053s] -- Up-to-date: /meshes/L5.STL
+[0.053s] -- Up-to-date: /meshes/L8.STL
+[0.054s] -- Up-to-date: /urdf
+[0.055s] -- Up-to-date: /urdf/GP7_Robot_A1_ZAxis_A2.urdf
+[0.055s] -- Up-to-date: /urdf/GP7_Robot_A1_ZAxis_A2.csv
+[0.055s] Invoked command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2' returned '0': /usr/bin/cmake --install /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2

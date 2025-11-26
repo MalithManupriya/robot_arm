@@ -1,0 +1,10 @@
+[0.026s] Invoking command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2': /usr/bin/cmake --build /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2 -- -j8 -l8
+[0.148s] Invoked command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2' returned '0': /usr/bin/cmake --build /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2 -- -j8 -l8
+[0.159s] Invoking command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2': /usr/bin/cmake --install /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2
+[0.169s] -- Install configuration: ""
+[0.170s] -- Up-to-date: /config
+[0.170s] [31mCMake Error at cmake_install.cmake:54 (file):
+[0.170s]   file INSTALL cannot set permissions on "/config": Operation not permitted.
+[0.170s] 
+[0.170s] [0m
+[0.173s] Invoked command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2' returned '1': /usr/bin/cmake --install /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2

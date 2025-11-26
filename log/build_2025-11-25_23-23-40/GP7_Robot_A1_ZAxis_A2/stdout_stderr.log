@@ -1,0 +1,6 @@
+-- Install configuration: ""
+-- Up-to-date: /config
+[31mCMake Error at cmake_install.cmake:54 (file):
+  file INSTALL cannot set permissions on "/config": Operation not permitted.
+
+[0m

@@ -1,0 +1,15 @@
+[0.018s] Invoking command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2': /usr/bin/cmake /home/malith/robot_arm/src/GP7_Robot_A1_ZAxis_A2 -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/malith/robot_arm/install/GP7_Robot_A1_ZAxis_A2
+[0.031s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.032s]   Compatibility with CMake < 3.5 will be removed from a future version of
+[0.032s]   CMake.
+[0.032s] 
+[0.032s]   Update the VERSION argument <min> value or use a ...<max> suffix to tell
+[0.032s]   CMake that the project does not need compatibility with older versions.
+[0.032s] 
+[0.032s] [0m
+[0.033s] [31mCMake Error at CMakeLists.txt:6 (catkin_package):
+[0.033s]   Unknown CMake command "catkin_package".
+[0.033s] 
+[0.033s] [0m
+[0.033s] -- Configuring incomplete, errors occurred!
+[0.035s] Invoked command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2' returned '1': /usr/bin/cmake /home/malith/robot_arm/src/GP7_Robot_A1_ZAxis_A2 -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/malith/robot_arm/install/GP7_Robot_A1_ZAxis_A2

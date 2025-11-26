@@ -1,0 +1,480 @@
+<sdf version='1.11'>
+  <model name='GP7_Robot_A1_ZAxis_A2'>
+    <link name='base_link'>
+      <inertial>
+        <pose>0.0055700000000000003 -1.2548e-06 0.094757999999999995 0 0 0</pose>
+        <mass>5.2153999999999998</mass>
+        <inertia>
+          <ixx>0.026026000000000001</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.025295000000000002</iyy>
+          <iyz>4.7704000000000003e-05</iyz>
+          <izz>0.02172</izz>
+        </inertia>
+      </inertial>
+      <collision name='base_link_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/base_link.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='base_link_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/base_link.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.941174984 0.941174984 0.941174984 1</diffuse>
+          <ambient>0.941174984 0.941174984 0.941174984 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='J1' type='revolute'>
+      <pose relative_to='base_link'>0 0 0.19952 0 0 0</pose>
+      <parent>base_link</parent>
+      <child>L1</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-2.9670000000000001</lower>
+          <upper>2.9670000000000001</upper>
+          <effort>30</effort>
+          <velocity>6.5449999999999999</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='L1'>
+      <pose relative_to='J1'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.015671999999999998 0.00013449999999999999 0.090427999999999994 0 0 0</pose>
+        <mass>2.9447000000000001</mass>
+        <inertia>
+          <ixx>0.011181</ixx>
+          <ixy>1.703e-06</ixy>
+          <ixz>0.0021792999999999999</ixz>
+          <iyy>0.011946999999999999</iyy>
+          <iyz>0</iyz>
+          <izz>0.0088687000000000002</izz>
+        </inertia>
+      </inertial>
+      <collision name='L1_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L1.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='L1_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L1.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.941174984 0.941174984 0.941174984 1</diffuse>
+          <ambient>0.941174984 0.941174984 0.941174984 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='J2' type='revolute'>
+      <pose relative_to='L1'>-0.040000000000000001 0 0.13048000000000001 1.5708 0 0</pose>
+      <parent>L1</parent>
+      <child>L2</child>
+      <axis>
+        <xyz>0 0 -1</xyz>
+        <limit>
+          <lower>-1.135</lower>
+          <upper>2.5299999999999998</upper>
+          <effort>30</effort>
+          <velocity>5.4969999999999999</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='L2'>
+      <pose relative_to='J2'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0.027625 0.19499 0.00020193000000000001 0 0 0</pose>
+        <mass>6.2405999999999997</mass>
+        <inertia>
+          <ixx>0.1263</ixx>
+          <ixy>0.00019254</ixy>
+          <ixz>4.2905999999999999e-05</ixz>
+          <iyy>0.027757</iyy>
+          <iyz>0</iyz>
+          <izz>0.11051999999999999</izz>
+        </inertia>
+      </inertial>
+      <collision name='L2_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L2.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='L2_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L2.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.941174984 0.941174984 0.941174984 1</diffuse>
+          <ambient>0.941174984 0.941174984 0.941174984 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='J3' type='revolute'>
+      <pose relative_to='L2'>0 0.44500000000000001 0 -3.1415853071795872 4.2351647362715017e-22 -1.5708</pose>
+      <parent>L2</parent>
+      <child>L3</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1.222</lower>
+          <upper>3.3159999999999998</upper>
+          <effort>30</effort>
+          <velocity>7.1550000000000002</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='L3'>
+      <pose relative_to='J3'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.020055 -0.015909 0.00085391000000000004 0 0 0</pose>
+        <mass>2.8492000000000002</mass>
+        <inertia>
+          <ixx>0.0069341999999999997</ixx>
+          <ixy>0.00090368000000000002</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0082319000000000003</iyy>
+          <iyz>0</iyz>
+          <izz>0.0077914999999999998</izz>
+        </inertia>
+      </inertial>
+      <collision name='L3_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L3.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='L3_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L3.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.941174984 0.941174984 0.941174984 1</diffuse>
+          <ambient>0.941174984 0.941174984 0.941174984 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='J4' type='revolute'>
+      <pose relative_to='L3'>-0.040000000000000001 0 0 -1.5708 0 0</pose>
+      <parent>L3</parent>
+      <child>L4</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-3.3159999999999998</lower>
+          <upper>3.3159999999999998</upper>
+          <effort>30</effort>
+          <velocity>9.5990000000000002</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='L4'>
+      <pose relative_to='J4'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0.00014939 0.00016035999999999999 0.24576999999999999 0 0 0</pose>
+        <mass>2.7553999999999998</mass>
+        <inertia>
+          <ixx>0.010085</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.010784999999999999</iyy>
+          <iyz>0.00031848999999999999</iyz>
+          <izz>0.0030856999999999998</izz>
+        </inertia>
+      </inertial>
+      <collision name='L4_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L4.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='L4_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L4.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.941174984 0.941174984 0.941174984 1</diffuse>
+          <ambient>0.941174984 0.941174984 0.941174984 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='J5' type='revolute'>
+      <pose relative_to='L4'>0 0 0.44 1.5708 0 0</pose>
+      <parent>L4</parent>
+      <child>L5</child>
+      <axis>
+        <xyz>0.017451999999999999 0 0.99985000000000002</xyz>
+        <limit>
+          <lower>-2.3559999999999999</lower>
+          <upper>2.3559999999999999</upper>
+          <effort>30</effort>
+          <velocity>9.5990000000000002</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='L5'>
+      <pose relative_to='J5'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.00022335000000000001 0.01321 0.0017526 0 0 0</pose>
+        <mass>0.24589</mass>
+        <inertia>
+          <ixx>0.00013956</ixx>
+          <ixy>2.1399e-06</ixy>
+          <ixz>1.0002e-06</ixz>
+          <iyy>0.00015684</iyy>
+          <iyz>1.2550000000000001e-06</iyz>
+          <izz>0.00018560000000000001</izz>
+        </inertia>
+      </inertial>
+      <collision name='L5_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L5.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='L5_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L5.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.941174984 0.941174984 0.941174984 1</diffuse>
+          <ambient>0.941174984 0.941174984 0.941174984 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='J6' type='revolute'>
+      <pose relative_to='L5'>0 0 0 -1.5708 0 0</pose>
+      <parent>L5</parent>
+      <child>L6</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>0</lower>
+          <upper>6.2831999999999999</upper>
+          <effort>30</effort>
+          <velocity>17.452999999999999</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='L6'>
+      <pose relative_to='J6'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-3.4390000000000002e-12 9.8783000000000004e-13 0.096385999999999999 0 0 0</pose>
+        <mass>0.076892000000000002</mass>
+        <inertia>
+          <ixx>3.8067e-05</ixx>
+          <ixy>2.1708000000000002e-22</ixy>
+          <ixz>4.2198e-21</ixz>
+          <iyy>3.2045000000000002e-05</iyy>
+          <iyz>0</iyz>
+          <izz>4.0209000000000001e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='L6_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L6.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='L6_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L6.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.857837498 0.759800017 0.661762476 1</diffuse>
+          <ambient>0.857837498 0.759800017 0.661762476 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='J7' type='revolute'>
+      <pose relative_to='L6'>0 0.044379000000000002 0.11015 1.5708 5.5511151231257827e-17 -1.5708</pose>
+      <parent>L6</parent>
+      <child>L7</child>
+      <axis>
+        <xyz>0 0 -1</xyz>
+        <limit>
+          <lower>-1.5700000000000001</lower>
+          <upper>0</upper>
+          <effort>30</effort>
+          <velocity>10</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='L7'>
+      <pose relative_to='J7'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>0.015494000000000001 0.057693000000000001 0 0 0 0</pose>
+        <mass>0.040444000000000001</mass>
+        <inertia>
+          <ixx>5.0253999999999997e-05</ixx>
+          <ixy>0</ixy>
+          <ixz>2.7311999999999998e-21</ixz>
+          <iyy>4.2536999999999996e-06</iyy>
+          <iyz>1.2971999999999999e-20</iyz>
+          <izz>5.2363e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='L7_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L7.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='L7_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L7.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.862749994 0.764699996 0.661762476 1</diffuse>
+          <ambient>0.862749994 0.764699996 0.661762476 1</ambient>
+        </material>
+      </visual>
+    </link>
+    <joint name='J8' type='revolute'>
+      <pose relative_to='L6'>0 -0.044379000000000002 0.11015 1.5708 5.5511151231257827e-17 -1.5708</pose>
+      <parent>L6</parent>
+      <child>L8</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>0</lower>
+          <upper>1.5700000000000001</upper>
+          <effort>30</effort>
+          <velocity>10</velocity>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+      </axis>
+    </joint>
+    <link name='L8'>
+      <pose relative_to='J8'>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.015494000000000001 0.057693000000000001 -1.1102e-16 0 0 0</pose>
+        <mass>0.040444000000000001</mass>
+        <inertia>
+          <ixx>5.0253999999999997e-05</ixx>
+          <ixy>5.3226999999999999e-06</ixy>
+          <ixz>0</ixz>
+          <iyy>4.2536999999999996e-06</iyy>
+          <iyz>1.4329e-20</iyz>
+          <izz>5.2363e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name='L8_collision'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L8.STL</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <visual name='L8_visual'>
+        <pose>0 0 0 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>model://robot_description/meshes/L8.STL</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <diffuse>0.862749994 0.764699996 0.661762476 1</diffuse>
+          <ambient>0.862749994 0.764699996 0.661762476 1</ambient>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

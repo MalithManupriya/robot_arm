@@ -1,0 +1,19 @@
+-- Install configuration: ""
+-- Installing: /config
+-- Installing: /config/joint_names_GP7_Robot_A1_ZAxis_A2.yaml
+-- Installing: /launch
+-- Installing: /launch/display.launch
+-- Installing: /launch/gazebo.launch
+-- Installing: /meshes
+-- Installing: /meshes/L2.STL
+-- Installing: /meshes/L6.STL
+-- Installing: /meshes/L7.STL
+-- Installing: /meshes/base_link.STL
+-- Installing: /meshes/L3.STL
+-- Installing: /meshes/L4.STL
+-- Installing: /meshes/L1.STL
+-- Installing: /meshes/L5.STL
+-- Installing: /meshes/L8.STL
+-- Installing: /urdf
+-- Installing: /urdf/GP7_Robot_A1_ZAxis_A2.urdf
+-- Installing: /urdf/GP7_Robot_A1_ZAxis_A2.csv

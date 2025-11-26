@@ -1,0 +1,1 @@
+Invoking command in '/home/malith/robot_arm/build/robot_description': /usr/bin/cmake --build /home/malith/robot_arm/build/robot_description -- -j8 -l8

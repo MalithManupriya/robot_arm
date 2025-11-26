@@ -1,0 +1,19 @@
+-- Install configuration: ""
+-- Up-to-date: /config
+-- Up-to-date: /config/joint_names_GP7_Robot_A1_ZAxis_A2.yaml
+-- Up-to-date: /launch
+-- Up-to-date: /launch/display.launch
+-- Up-to-date: /launch/gazebo.launch
+-- Up-to-date: /meshes
+-- Up-to-date: /meshes/L2.STL
+-- Up-to-date: /meshes/L6.STL
+-- Up-to-date: /meshes/L7.STL
+-- Up-to-date: /meshes/base_link.STL
+-- Up-to-date: /meshes/L3.STL
+-- Up-to-date: /meshes/L4.STL
+-- Up-to-date: /meshes/L1.STL
+-- Up-to-date: /meshes/L5.STL
+-- Up-to-date: /meshes/L8.STL
+-- Up-to-date: /urdf
+-- Up-to-date: /urdf/GP7_Robot_A1_ZAxis_A2.urdf
+-- Up-to-date: /urdf/GP7_Robot_A1_ZAxis_A2.csv

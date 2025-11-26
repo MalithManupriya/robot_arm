@@ -1,0 +1,6 @@
+source;share/GP7_Robot_A1_ZAxis_A2/hook/ros_package_path.dsv
+source;share/GP7_Robot_A1_ZAxis_A2/hook/ros_package_path.sh
+source;share/GP7_Robot_A1_ZAxis_A2/hook/pkg_config_path.dsv
+source;share/GP7_Robot_A1_ZAxis_A2/hook/pkg_config_path.sh
+source;share/GP7_Robot_A1_ZAxis_A2/hook/pkg_config_path_multiarch.dsv
+source;share/GP7_Robot_A1_ZAxis_A2/hook/pkg_config_path_multiarch.sh

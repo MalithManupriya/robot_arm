@@ -1,0 +1,1 @@
+[0.025s] Invoking command in '/home/malith/robot_arm/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/malith/r2_robotArm_A1/install/python_includes:/opt/ros/jazzy /usr/bin/cmake --build /home/malith/robot_arm/build/robot_description -- -j8 -l8

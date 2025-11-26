@@ -1,0 +1,6 @@
+Invoking command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2': /usr/bin/cmake /home/malith/robot_arm/src/GP7_Robot_A1_ZAxis_A2 -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/malith/robot_arm/install/GP7_Robot_A1_ZAxis_A2
+Invoked command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2' returned '0': /usr/bin/cmake /home/malith/robot_arm/src/GP7_Robot_A1_ZAxis_A2 -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/malith/robot_arm/install/GP7_Robot_A1_ZAxis_A2
+Invoking command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2': /usr/bin/cmake --build /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2 -- -j8 -l8
+Invoked command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2' returned '0': /usr/bin/cmake --build /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2 -- -j8 -l8
+Invoking command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2': /usr/bin/cmake --install /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2
+Invoked command in '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2' returned '1': /usr/bin/cmake --install /home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2

@@ -1,0 +1,73 @@
+[0.000000] (-) TimerEvent: {}
+[0.000833] (GP7_Robot_A1_ZAxis_A2) JobQueued: {'identifier': 'GP7_Robot_A1_ZAxis_A2', 'dependencies': OrderedDict()}
+[0.000918] (robot_description) JobQueued: {'identifier': 'robot_description', 'dependencies': OrderedDict()}
+[0.001013] (GP7_Robot_A1_ZAxis_A2) JobStarted: {'identifier': 'GP7_Robot_A1_ZAxis_A2'}
+[0.004213] (robot_description) JobStarted: {'identifier': 'robot_description'}
+[0.006355] (GP7_Robot_A1_ZAxis_A2) JobProgress: {'identifier': 'GP7_Robot_A1_ZAxis_A2', 'progress': 'cmake'}
+[0.006958] (GP7_Robot_A1_ZAxis_A2) JobProgress: {'identifier': 'GP7_Robot_A1_ZAxis_A2', 'progress': 'build'}
+[0.007975] (GP7_Robot_A1_ZAxis_A2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2', '--', '-j8', '-l8'], 'cwd': '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2', 'env': OrderedDict({'SUDO_GID': '1000', 'MAIL': '/var/mail/root', 'USER': 'root', 'HOME': '/root', 'COLORTERM': 'truecolor', 'SUDO_UID': '1000', 'LOGNAME': 'root', 'TERM': 'xterm-256color', 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SUDO_COMMAND': '/usr/bin/colcon build', 'SHELL': '/bin/bash', 'SUDO_USER': 'malith', 'LC_ALL': 'en_US.UTF-8', 'PWD': '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2', 'COLCON': '1'}), 'shell': False}
+[0.012988] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'cmake'}
+[0.013577] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'build'}
+[0.014202] (robot_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/malith/robot_arm/build/robot_description', '--', '-j8', '-l8'], 'cwd': '/home/malith/robot_arm/build/robot_description', 'env': OrderedDict({'SUDO_GID': '1000', 'MAIL': '/var/mail/root', 'USER': 'root', 'HOME': '/root', 'COLORTERM': 'truecolor', 'SUDO_UID': '1000', 'LOGNAME': 'root', 'TERM': 'xterm-256color', 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SUDO_COMMAND': '/usr/bin/colcon build', 'SHELL': '/bin/bash', 'SUDO_USER': 'malith', 'LC_ALL': 'en_US.UTF-8', 'PWD': '/home/malith/robot_arm/build/robot_description', 'COLCON': '1'}), 'shell': False}
+[0.032793] (robot_description) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.036420] (GP7_Robot_A1_ZAxis_A2) CommandEnded: {'returncode': 0}
+[0.037395] (GP7_Robot_A1_ZAxis_A2) JobProgress: {'identifier': 'GP7_Robot_A1_ZAxis_A2', 'progress': 'install'}
+[0.045264] (GP7_Robot_A1_ZAxis_A2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2'], 'cwd': '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2', 'env': OrderedDict({'SUDO_GID': '1000', 'MAIL': '/var/mail/root', 'USER': 'root', 'HOME': '/root', 'COLORTERM': 'truecolor', 'SUDO_UID': '1000', 'LOGNAME': 'root', 'TERM': 'xterm-256color', 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SUDO_COMMAND': '/usr/bin/colcon build', 'SHELL': '/bin/bash', 'SUDO_USER': 'malith', 'LC_ALL': 'en_US.UTF-8', 'PWD': '/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2', 'COLCON': '1'}), 'shell': False}
+[0.051031] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.051202] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /config\n'}
+[0.051561] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /config/joint_names_GP7_Robot_A1_ZAxis_A2.yaml\n'}
+[0.051733] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /launch\n'}
+[0.051879] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /launch/display.launch\n'}
+[0.052070] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /launch/gazebo.launch\n'}
+[0.052372] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /meshes\n'}
+[0.052486] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /meshes/L2.STL\n'}
+[0.052585] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /meshes/L6.STL\n'}
+[0.052722] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /meshes/L7.STL\n'}
+[0.052879] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /meshes/base_link.STL\n'}
+[0.053039] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /meshes/L3.STL\n'}
+[0.053183] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /meshes/L4.STL\n'}
+[0.053325] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /meshes/L1.STL\n'}
+[0.053477] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /meshes/L5.STL\n'}
+[0.054166] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /meshes/L8.STL\n'}
+[0.054748] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /urdf\n'}
+[0.055694] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /urdf/GP7_Robot_A1_ZAxis_A2.urdf\n'}
+[0.055849] (GP7_Robot_A1_ZAxis_A2) StdoutLine: {'line': b'-- Up-to-date: /urdf/GP7_Robot_A1_ZAxis_A2.csv\n'}
+[0.056001] (GP7_Robot_A1_ZAxis_A2) CommandEnded: {'returncode': 0}
+[0.068865] (GP7_Robot_A1_ZAxis_A2) JobEnded: {'identifier': 'GP7_Robot_A1_ZAxis_A2', 'rc': 0}
+[0.099894] (-) TimerEvent: {}
+[0.200308] (-) TimerEvent: {}
+[0.300657] (-) TimerEvent: {}
+[0.401018] (-) TimerEvent: {}
+[0.501471] (-) TimerEvent: {}
+[0.601845] (-) TimerEvent: {}
+[0.702237] (-) TimerEvent: {}
+[0.802816] (-) TimerEvent: {}
+[0.903362] (-) TimerEvent: {}
+[1.003992] (-) TimerEvent: {}
+[1.104466] (-) TimerEvent: {}
+[1.204959] (-) TimerEvent: {}
+[1.305483] (-) TimerEvent: {}
+[1.405989] (-) TimerEvent: {}
+[1.506474] (-) TimerEvent: {}
+[1.602156] (robot_description) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[1.602570] (robot_description) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/ament_cmake_core/cmake/package_templates/templates_2_cmake.py", line 21, in <module>\n'}
+[1.602723] (robot_description) StderrLine: {'line': b'    from ament_package.templates import get_environment_hook_template_path\n'}
+[1.602857] (robot_description) StderrLine: {'line': b"ModuleNotFoundError: No module named 'ament_package'\n"}
+[1.606667] (-) TimerEvent: {}
+[1.632682] (robot_description) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/ament_cmake_package_templates-extras.cmake:41 (message):\n'}
+[1.633021] (robot_description) StderrLine: {'line': b'  execute_process(/usr/bin/python3\n'}
+[1.633147] (robot_description) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/package_templates/templates_2_cmake.py\n'}
+[1.633231] (robot_description) StderrLine: {'line': b'  /home/malith/robot_arm/build/robot_description/ament_cmake_package_templates/templates.cmake)\n'}
+[1.633323] (robot_description) StderrLine: {'line': b'  returned error code 1\n'}
+[1.633407] (robot_description) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.633536] (robot_description) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/ament_cmake_coreConfig.cmake:41 (include)\n'}
+[1.633635] (robot_description) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake/cmake/ament_cmake_export_dependencies-extras.cmake:15 (find_package)\n'}
+[1.633720] (robot_description) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake/cmake/ament_cmakeConfig.cmake:41 (include)\n'}
+[1.633804] (robot_description) StderrLine: {'line': b'  CMakeLists.txt:9 (find_package)\n'}
+[1.633885] (robot_description) StderrLine: {'line': b'\n'}
+[1.633973] (robot_description) StderrLine: {'line': b'\x1b[0m\n'}
+[1.634067] (robot_description) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.635460] (robot_description) StderrLine: {'line': b'gmake: *** [Makefile:226: cmake_check_build_system] Error 1\n'}
+[1.637397] (robot_description) CommandEnded: {'returncode': 2}
+[1.637765] (robot_description) JobEnded: {'identifier': 'robot_description', 'rc': 2}
+[1.648669] (-) EventReactorShutdown: {}

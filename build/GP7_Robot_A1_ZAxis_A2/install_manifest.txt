@@ -1,0 +1,14 @@
+/config/joint_names_GP7_Robot_A1_ZAxis_A2.yaml
+/launch/display.launch
+/launch/gazebo.launch
+/meshes/L2.STL
+/meshes/L6.STL
+/meshes/L7.STL
+/meshes/base_link.STL
+/meshes/L3.STL
+/meshes/L4.STL
+/meshes/L1.STL
+/meshes/L5.STL
+/meshes/L8.STL
+/urdf/GP7_Robot_A1_ZAxis_A2.urdf
+/urdf/GP7_Robot_A1_ZAxis_A2.csv

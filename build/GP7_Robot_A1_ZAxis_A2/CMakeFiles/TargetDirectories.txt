@@ -1,0 +1,6 @@
+/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2/CMakeFiles/edit_cache.dir
+/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2/CMakeFiles/rebuild_cache.dir
+/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2/CMakeFiles/list_install_components.dir
+/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2/CMakeFiles/install.dir
+/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2/CMakeFiles/install/local.dir
+/home/malith/robot_arm/build/GP7_Robot_A1_ZAxis_A2/CMakeFiles/install/strip.dir
